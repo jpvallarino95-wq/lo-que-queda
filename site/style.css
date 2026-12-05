@@ -24,7 +24,7 @@ a:focus-visible{outline:1px solid var(--red);outline-offset:4px}
 .skip{position:absolute;left:-999px}
 .skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.3rem .6rem;z-index:2}
 
-.wrap{width:100%;max-width:34em;margin:0 auto;padding:0 1.4rem}
+.wrap{width:100%;max-width:34rem;margin:0 auto;padding:0 1.4rem}
 .mono,.meta,nav,footer,.num,.colofon strong,.pager{font-family:var(--mono);font-size:.7rem;letter-spacing:.02em;line-height:1.7;font-weight:400}
 .meta,.pager,footer{color:var(--muted)}
 
